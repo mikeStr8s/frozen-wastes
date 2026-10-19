@@ -2,7 +2,7 @@
 
 _Construct, Netherese — party companion_
 
-A ten-foot golem of ancient stone and iron, bound to an **amulet** that [Dzaan](../characters/Dzaan.md)'s simulacrum handed over as payment for being made corporeal. [Aronious](../characters/Aronious.md) carries the amulet and commands the construct. It has 64 hit points.
+A ten-foot golem of ancient stone and iron, bound to an **[amulet](../artifacts/Shield%20Guardian%20Amulet.md)** that [Dzaan](../characters/Dzaan.md)'s simulacrum handed over as payment for being made corporeal. [Aronious](../characters/Aronious.md) carries the amulet and commands the construct. It has 64 hit points.
 
 ## Recovery
 
@@ -22,6 +22,7 @@ Since then:
 - Plugged the narrow entrance hall of [Sunblight Fortress](../atlas/Sunblight%20Fortress.md) as a wall of iron against nine enlarged Duergar
 - Hammered the [Chardalyn Dragon](Chardalyn%20Dragon.md) in the forge hard enough that light was still leaking from its plates eight hours later — then worked the same flank open at Easthaven with both fists, and got dragged about by the tail for its trouble
 - Came through a wall of the crashed nautiloid and destroyed a flesh golem's midsection in one blow
+- Took a severe beating from the **ice troll** in the giants' outpost on [Auril's Island](../atlas/Auril's%20Island.md) — and then, once the fight was over, **mended itself in a wash of blue arcane light**
 
 ## Stored Smites
 

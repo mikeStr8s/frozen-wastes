@@ -64,6 +64,8 @@ She was also, by [Terence Brightbrow](Terence%20Brightbrow.md)'s account and her
 - Freed a possessed kobold in the Termalaine mines by stealing the pouch the ghost was anchored to and dropping it down a mineshaft.
 - Opened the battle for the forge from inside an allied Duergar's beard, killing two of the four chanters in one stroke.
 - Exposed the Chardalyn Dragon's core with two lightning orbs, then drove the death-blast away from the militia with a final _thunderwave_.
+- Worked out that an ice troll's regeneration would not survive **fire**, and killed it with an orb wreathed in flame after everything the party cut had knitted shut.
+- Identified what the [Bracers of Archery](../artifacts/Bracers%20of%20Archery.md) wanted before anyone else did, and then offered [Aronious](Aronious.md) basic archery advice mid-apple.
 
 ## Stat Block
 
@@ -172,7 +174,7 @@ She was also, by [Terence Brightbrow](Terence%20Brightbrow.md)'s account and her
 
 ## Notable Possessions
 
-The **Sea Hag's Frozen Eye** (mounted on a stick), a **Helm of Telepathy** identified by ritual and passed on, **Torg's journal**, _The History of Caer-Dineval_, the **abandoned cave notes** from the bridge campsite, a **vial of ice troll blood**, **grell beak and tentacles**, twenty-five **splinters of shardeline**, four pebble-sized **tourmalines**, and a quantity of frozen dog food liberated from a speakeasy's cold-storage cellar.
+The [Sea Hag's Frozen Eye](../artifacts/Sea%20Hag's%20Frozen%20Eye.md) (mounted on a stick), the [Temporal Stasis Chest](../artifacts/Temporal%20Stasis%20Chest.md), a [Helm of Telepathy](../artifacts/Helm%20of%20Telepathy.md) identified by ritual and passed on, **Torg's journal**, _The History of Caer-Dineval_, the **abandoned cave notes** from the bridge campsite, a **vial of ice troll blood**, **grell beak and tentacles**, twenty-five **splinters of shardeline**, four pebble-sized **tourmalines**, and a quantity of frozen dog food liberated from a speakeasy's cold-storage cellar.
 
 She also carries a **Charm of the Ice Troll** — the snowflake a [Chwinga](../creatures/Chwinga.md) left for her overnight in the tundra.
 

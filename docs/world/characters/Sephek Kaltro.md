@@ -8,7 +8,7 @@ The party tracked him from [Trail's End Tavern](../atlas/Trail's%20End%20Tavern.
 
 He fought with inhuman grace, struck down [Aronious](Aronious.md), and died with the light going out of his eyes. His body melted into the snow, leaving only his blade.
 
-## The Dagger
+## [The Dagger](../artifacts/Sephek's%20Dagger.md)
 
 The weapon shattered as he fell — and then drew itself back together, the shards fusing into a dagger whose edge carries an eerie black anti-glow, as if even the darkness feared to touch it.
 

@@ -18,7 +18,7 @@ A hole in the floor leads down to a wizard's laboratory — shattered glass acro
 
 A chest bolted to what had been the floor hangs from the ceiling here. Yin Shen picked its lock at an uncomfortable angle and caught all four falling phials before one could shatter: **four potions of resistance**.
 
-A ruined bedchamber nearby holds the corpse of a long-dead wizard and an **invisible, locked chest** that keeps its contents in temporal stasis — airtight, watertight, fixed at a constant temperature. The leather-bound book inside crumbled to ash the instant it left, experiencing two thousand years in moments. [Hobbins](../characters/Hobbins.md) kept the chest and has since ridden out a radiant catastrophe inside it.
+A ruined bedchamber nearby holds the corpse of a long-dead wizard and an **[invisible, locked chest](../artifacts/Temporal%20Stasis%20Chest.md)** that keeps its contents in temporal stasis — airtight, watertight, fixed at a constant temperature. The leather-bound book inside crumbled to ash the instant it left, experiencing two thousand years in moments. [Hobbins](../characters/Hobbins.md) kept the chest and has since ridden out a radiant catastrophe inside it.
 
 ## The Occupants
 

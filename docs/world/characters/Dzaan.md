@@ -8,7 +8,7 @@ That was not the end of him.
 
 ## Party Interactions
 
-The party met him at [Trail's End Tavern](../atlas/Trail's%20End%20Tavern.md), where he gave them the [Lantern of Tracking](../artifacts/Lantern%20of%20Tracking.md) and thirty gold for information on [Chwingas](../creatures/Chwinga.md). [Yin Shen](Yin%20Shen.md) watched him burn in the town square the following day, and the party inherited his scorched [Gray Bag of Tricks](https://roll20.net/compendium/dnd5e/Bag%20of%20Tricks) and a scroll of [fireball](https://roll20.net/compendium/dnd5e/Fireball) as a reward from Imdra.
+The party met him at [Trail's End Tavern](../atlas/Trail's%20End%20Tavern.md), where he gave them the [Lantern of Tracking](../artifacts/Lantern%20of%20Tracking.md) and thirty gold for information on [Chwingas](../creatures/Chwinga.md). [Yin Shen](Yin%20Shen.md) watched him burn in the town square the following day, and the party inherited his scorched [Gray Bag of Tricks](../artifacts/Gray%20Bag%20of%20Tricks.md) and a scroll of [fireball](https://roll20.net/compendium/dnd5e/Fireball) as a reward from Imdra.
 
 One member of his expedition survived: [Randy Grailden](Randy%20Grailden.md), who sold the party a map to Dzaan's tower.
 
@@ -33,6 +33,14 @@ On a cold night camped short of the Sea of Moving Ice, Dzaan lurched upright fro
 He returned after the ceremorphs' ship left the valley — blue, translucent, the landscape visible through him. He was astonished to hear the dragon was dead.
 
 Then he told them what he had been doing in Icewind Dale all along: a Netherese city, **Ythryn**, lies buried in the Reghed Glacier. Auril's magic guards the ice, and neither fire nor pick will open it. The **Codicil of White**, on Auril's island out in the Sea of Moving Ice, holds an incantation that will. He wants the party to find it — and to recover **Professor Skant**, his stolen professor orb and an expert on the Netherese Empire. The payoff is the city itself and whatever magic is still lying in it.
+
+## The Orb
+
+**[Professor Skant](../artifacts/Professor%20Skant.md) has been recovered**, and the thief identified: **[Nass Lantomir](Nass%20Lantomir.md)**, who took it to [Auril's Island](../atlas/Auril's%20Island.md) chasing the same book Dzaan sent the party after, and died in the snow holding it.
+
+The orb corroborates his account of [Ythryn](../atlas/Ythryn.md) independently — the first outside confirmation of anything he has told them.
+
+Dzaan has not yet been told it was found.
 
 !!! note "Canon inconsistency"
     Dzaan names two different pursuers in two different sessions. In Session 20 he is fleeing the **Red Wizards of Thay**; in Session 27 he is dodging the **Arcane Brotherhood**. Both appear in the published story as written and are recorded here unreconciled.

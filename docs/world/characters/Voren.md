@@ -18,7 +18,7 @@ Asked whether he would come to the party's aid if called by _sending_:
 
 ## The Trade
 
-When Yin Shen came in with the **psi crystal** she had taken from a mind flayer's skull in the Termalaine mines, Voren stopped using his mouth and spoke inside their heads instead. He named the crystal, and showed them the one burnt out in the ship's propulsion.
+When Yin Shen came in with the **[psi crystal](../artifacts/Psi%20Crystal.md)** she had taken from a mind flayer's skull in the Termalaine mines, Voren stopped using his mouth and spoke inside their heads instead. He named the crystal, and showed them the one burnt out in the ship's propulsion.
 
 He refused to trade future transport. An item he would do. [Dredavex](Dredavex.md) produced a small chitinous chest holding a pair of crystal lenses and an owl-shaped helmet capped with something very like a brain — later identified as **Eyes of Minute Seeing** and a **Helm of Telepathy**.
 

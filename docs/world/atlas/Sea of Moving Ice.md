@@ -29,3 +29,11 @@ Under cliffs of ice fifty feet high, **masts stand up out of the water** with th
 ## Destinations
 
 - [Auril's Island](Auril's%20Island.md), marked on Dzaan's map at a spot the captain swore held no land at all
+
+## What the Sea Has Taken
+
+A **three-masted ship** lies sunk below a bluff on [Auril's Island](Auril's%20Island.md) itself, with the body of its passenger [Nass Lantomir](../characters/Nass%20Lantomir.md) frozen on the shore above it.
+
+Whatever the quartermaster was afraid of, the party's own captain saw [Auril](../deities/Auril.md) rise off the island and fly away with an aurora behind her. Asked for holy water afterward, he said:
+
+> "We don't carry such things on our boats. Not a superstitious lot here."

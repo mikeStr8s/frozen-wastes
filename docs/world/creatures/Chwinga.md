@@ -20,7 +20,7 @@ Then it darted behind a rock and came back carrying a **snowflake** — enormous
 
 It looked back at Aronious once — a look that seemed to say that was entirely the plan all along — and disappeared.
 
-All three party members carry one. On their sheets the snowflake is recorded as the **Charm of the Ice Troll**.
+All three party members carry one. On their sheets the snowflake is recorded as the **[Charm of the Ice Troll](../artifacts/Charm%20of%20the%20Ice%20Troll.md)**.
 
 ### Old Acquaintances
 

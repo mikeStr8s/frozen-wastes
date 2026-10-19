@@ -22,3 +22,9 @@ Dzaan wants two things:
 The payoff is the city itself, and whatever magic is still lying around in it.
 
 The party took the job. He marked the island on their map.
+
+## Corroboration
+
+On the island they recovered **[Professor Skant](../artifacts/Professor%20Skant.md)**, an expert on the Netherese Empire, which told them the same thing without being asked and without any connection to Dzaan: the Codicil is inside [Grimskalle](Grimskalle.md), and reading from it breaks the glacier open and lays the city bare.
+
+It is the first confirmation of Dzaan's story from a source that is not Dzaan.

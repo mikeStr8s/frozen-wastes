@@ -10,6 +10,20 @@ She is not a distant power. The party has seen her.
 
 [Hobbins](../characters/Hobbins.md) hurled _magic missile_ at the flying visage out of pure rage. The darts faltered and faded before reaching her. Auril took no notice.
 
+## The Second Sighting
+
+Much closer, and on her own ground.
+
+The party had come down off [Soppo](../characters/Soppo.md)'s tour and were back at the dock at night when the fog lifted and **something rose from [Grimskalle](../atlas/Grimskalle.md)**. It was Auril, and she flew off the island with an aurora trailing behind her.
+
+Hobbins wanted to send her a message. The others stopped her.
+
+The captain of the ship that had carried them saw it too, and it showed. Asked afterward for holy water, he said:
+
+> "We don't carry such things on our boats. Not a superstitious lot here."
+
+The party did not wait for her to leave a second time. They went up the mountain the next morning.
+
 ## Her Reach
 
 - **[Yin Shen](../characters/Yin%20Shen.md)** fell to the mortal world marked by Auril's endless Rime.
@@ -22,7 +36,13 @@ She is not a distant power. The party has seen her.
 
 Out in the [Sea of Moving Ice](../atlas/Sea%20of%20Moving%20Ice.md) lies **[Auril's Island](../atlas/Auril's%20Island.md)**, and at its centre the fortress of [Grimskalle](../atlas/Grimskalle.md). The **[Codicil of White](../artifacts/The%20Codicil%20of%20White.md)** is kept there — the book [Dzaan](../characters/Dzaan.md) believes holds an incantation that can split the glacier.
 
-The ice mephit **[Soppo](../characters/Soppo.md)** calls it _the lady's book_.
+The ice mephit **[Soppo](../characters/Soppo.md)** calls it _the lady's book_. Frost giants held the island before her; she kept one of them, an old giant, sworn to guard Grimskalle.
+
+### The Sculptures
+
+At the foot of the island's central mountain is a garden of ice sculptures — bears, elk, sabertooth tigers, wolves, yeti, remorhazes, a white dragon. Every one of them perfect, and every one of them **formerly alive**. Some are recent and some are ancient.
+
+The Lady does not like visitors. The island's monsters may stay as long as they leave her sculptures alone.
 
 ## Opposition
 

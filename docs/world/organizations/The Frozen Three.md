@@ -19,7 +19,7 @@ He found her in the Northlook with a ferret drinking out of a tankard roughly it
 ## Companions
 
 - **[Polard Hinscrop](../characters/Polard%20Hinscrop.md)** — gnome instrument merchant, joined at [Easthaven](../atlas/Easthaven.md); currently on hiatus from adventuring to rebuild his shop
-- **The [Shield Guardian](../creatures/Shield%20Guardian.md)** — a Netherese construct bound to Aronious's amulet, painted green, pink, purple, and black with a pink peace symbol on its forehead
+- **The [Shield Guardian](../creatures/Shield%20Guardian.md)** — a Netherese construct bound to Aronious's [amulet](../artifacts/Shield%20Guardian%20Amulet.md), painted green, pink, purple, and black with a pink peace symbol on its forehead
 - **[Dzaan](../characters/Dzaan.md)** — travelled with them as "Gustavo" until he fled a teleportation circle in the snow; now an employer
 - **[Mylbor Tarrfak](../characters/Mylbor%20Tarrfak.md)** — dwarf trophy hunter, answers a _sending_ immediately and enthusiastically
 

@@ -33,4 +33,4 @@ The legend of **[Angajuk](../characters/Angajuk.md)**, the whale with a wrecked 
 
 ## Boons
 
-A godling can grant power deliberately. After the party killed Skree, [Lupine](../characters/Lupine.md) rose to his full height, had them hold their weapons aloft, and exhaled frozen air that settled on the steel and wood as ice crystals before fading into them. Both [Hobbins](../characters/Hobbins.md) and [Yin Shen](../characters/Yin%20Shen.md) carry the result as **Lupine's Boon**: +1 to hit, +1 to damage.
+A godling can grant power deliberately. After the party killed Skree, [Lupine](../characters/Lupine.md) rose to his full height, had them hold their weapons aloft, and exhaled frozen air that settled on the steel and wood as ice crystals before fading into them. Both [Hobbins](../characters/Hobbins.md) and [Yin Shen](../characters/Yin%20Shen.md) carry the result as **[Lupine's Boon](../artifacts/Lupine's%20Boon.md)**: +1 to hit, +1 to damage.

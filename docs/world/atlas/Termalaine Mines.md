@@ -24,7 +24,7 @@ It was **possessed**. Something was riding behind its eyes and speaking through 
 
 The ghost erupted from the kobold like steam from a wound, shrieking, and plunged after it into the dark.
 
-Also found here: a **mind flayer's skull** holding the psi crystal that would later get a nautiloid off the ground.
+Also found here: a **mind flayer's skull** holding the [psi crystal](../artifacts/Psi%20Crystal.md) that would later get a nautiloid off the ground.
 
 ## The Mine Now
 

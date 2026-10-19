@@ -18,7 +18,7 @@ The party killed Skree and returned with his collar and the corrupt totem they f
 
 > "I am needed here. My domain requires me. But know this — you have proven yourselves, and you have earned my friendship. Should you face a threat too great to bear alone, call upon me. I will come."
 
-Then he rose to his full height, a blue glow rising off him, and had the party hold their weapons aloft. Frozen air poured from his maw and settled on the steel and wood as delicate ice crystals before fading into them. Both Hobbins and Yin Shen carry the result on their sheets as **Lupine's Boon** — a gift of the dire wolf demigod, +1 to hit and +1 to damage.
+Then he rose to his full height, a blue glow rising off him, and had the party hold their weapons aloft. Frozen air poured from his maw and settled on the steel and wood as delicate ice crystals before fading into them. Both Hobbins and Yin Shen carry the result on their sheets as **[Lupine's Boon](../artifacts/Lupine's%20Boon.md)** — a gift of the dire wolf demigod, +1 to hit and +1 to damage.
 
 His name still carries weight in the Dale. When the party needed an ancient white dragon to take a _sending_ seriously, the message they chose to send was that **Lupine can vouch**.
 

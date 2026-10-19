@@ -82,6 +82,18 @@ She offered a prayer of thanks to her sister when the dragon was dead.
 - Held the rope at the burning goblin stronghold until every one of her companions was down it.
 - Pinned the Chardalyn Dragon's head by driving her shortsword into a vent in its neck.
 - Sold the Sunblight treasure to an Easthaven jeweler without telling anyone, and has still not said what the total was.
+- Lifted [Professor Skant](../artifacts/Professor%20Skant.md) from a frozen corpse on [Auril's Island](../atlas/Auril's%20Island.md), and threw out the ghost that immediately tried to wear her.
+- Stood against a wall with an apple on her head while [Aronious](Aronious.md) shot it five times.
+
+## The Passenger
+
+**[Nass Lantomir](Nass%20Lantomir.md)** — a thief's ghost, bound in death to steal the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md) — tried to possess Yin Shen the moment she picked up Professor Skant. She threw it out. It tried [Aronious](Aronious.md) next and did no better.
+
+Then it bargained: carry me to [Grimskalle](../atlas/Grimskalle.md), and I will tell you where my lost spellbook is.
+
+**Yin Shen agreed to carry her, and kept her body for herself.**
+
+She is walking into Grimskalle with a rival claimant to the book riding along.
 
 ## Stat Block
 
@@ -206,6 +218,8 @@ She offered a prayer of thanks to her sister when the dragon was dead.
 
 ## Notable Possessions
 
-**Helm of Telepathy**, attuned on the road to Targos. The **Gray Bag of Tricks** and **Dzaan's folio** of handwritten magic. A **book of Netheril** and a **chardalyn notebook**. Three **potions of resistance** (acid, cold, force). An **owl familiar**, scouted ahead of the ship all the way to Auril's island.
+[Helm of Telepathy](../artifacts/Helm%20of%20Telepathy.md), attuned on the road to Targos. [Sephek's Dagger](../artifacts/Sephek's%20Dagger.md). The [Gray Bag of Tricks](../artifacts/Gray%20Bag%20of%20Tricks.md), the [Grell Tentacle Whip](../artifacts/Grell%20Tentacle%20Whip.md), and **Dzaan's folio** of handwritten magic. A **book of Netheril** and a **chardalyn notebook**. Three **potions of resistance** (acid, cold, force). An **owl familiar**, which has scouted ahead of the ship, over the valley of the nautiloid, and down an ice troll's burrow.
+
+She also carries [Professor Skant](../artifacts/Professor%20Skant.md), and [Nass Lantomir](Nass%20Lantomir.md).
 
 She also carries a **Charm of the Ice Troll**: the snowflake a [Chwinga](../creatures/Chwinga.md) left for her to find in the morning after keeping [Aronious](Aronious.md) company through his watch.

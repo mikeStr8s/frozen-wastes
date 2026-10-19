@@ -63,6 +63,22 @@ He now walks as both ranger and paladin, sworn to the Ancients.
 - Commissioned the **Giant's Bone Longbow** from an Easthaven fletcher, paid for with a frost giant's bone Hobbins had been carrying.
 - Bonded to the Netherese **Shield Guardian** through the amulet recovered from the black spire, and has commanded it since.
 - Lashed the Chardalyn Dragon's jaw shut with _thorn whip_ at the walls of Easthaven, then put an arrow clean through the core at its heart.
+- Put five arrows in a row through an apple on [Yin Shen](Yin%20Shen.md)'s head to attune the [Bracers of Archery](../artifacts/Bracers%20of%20Archery.md).
+
+## Five Arrows Through an Apple
+
+[Hobbins](Hobbins.md) found the [Bracers of Archery](../artifacts/Bracers%20of%20Archery.md) on a dead archer in an ice troll's burrow on [Auril's Island](../atlas/Auril's%20Island.md), gave them to Aronious, and then worked out what they wanted: **five true shots in a row, at a target of his choosing.**
+
+He chose an apple.
+
+Then he chose [Yin Shen](Yin%20Shen.md) to stand under it.
+
+It took some talking. **She agreed in exchange for a favor** — one Aronious kept a veto over. She stood against the wall with the apple on her head, and he put five arrows through it. Hobbins offered some basic advice on one of them. [Soppo](Soppo.md) enjoyed the whole thing enormously.
+
+The bracers took.
+
+!!! note "Outstanding"
+    Aronious owes [Yin Shen](Yin%20Shen.md) a favor, subject to his veto. Neither has said what it is.
 
 ## Stat Block
 
@@ -165,6 +181,6 @@ He now walks as both ranger and paladin, sworn to the Ancients.
 
 ## Allies
 
-- The **Shield Guardian** (64 HP), bound to the amulet he carries
-- His primal companion, most recently a reindeer of Icewind Dale
+- The **[Shield Guardian](../creatures/Shield%20Guardian.md)** (64 HP), bound to the [amulet](../artifacts/Shield%20Guardian%20Amulet.md) he carries
+- His primal companion, most recently a reindeer of Icewind Dale — **destroyed by an ice troll** in the giants' outpost on Auril's Island, and called back afterward
 - A **Charm of the Ice Troll** — the snowflake a [Chwinga](../creatures/Chwinga.md) pressed into his hand on a night watch
