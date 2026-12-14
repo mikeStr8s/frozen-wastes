@@ -21,6 +21,12 @@ Skant corroborated the job independently of Dzaan, which matters — until this 
 - The **[Codicil of White](The%20Codicil%20of%20White.md)** is inside [Grimskalle](../atlas/Grimskalle.md).
 - Read from it, and the **[Reghed Glacier](../atlas/Reghed%20Glacier.md)** can be broken open and the Netherese city beneath it laid bare.
 
+## The Cure
+
+When Hobbins was petrified beneath Grimskalle, Skant was unexpectedly helpful. One might think a powerful spell was required, he said, and that was true. But one could also **distill basilisk venom**, over an evening or two, into a tonic to pour over the afflicted.
+
+He explained it again for [Drumly Hobbins](../characters/Drumly%20Hobbins.md) at [The Magikal Morgue](../atlas/The%20Magikal%20Morgue.md) — Drumly was very interested in the orb; it was not for sale — and then guided Yin Shen and Aronious through **eight hours of brewing** in a Goodmead inn.
+
 ## Status
 
 **In the party's hands.** Dzaan wants it back, and has not yet been told it was found.

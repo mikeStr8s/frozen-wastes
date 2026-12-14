@@ -1,6 +1,6 @@
 # Nass Lantomir
 
-_Ghost — thief, and rival claimant to the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md)_
+_Ghost, now at rest — thief, and rival claimant to the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md)_
 
 Somebody else wanted the Lady's book first.
 
@@ -36,7 +36,13 @@ So she bargained. Carry her there, and she will tell the party where her **lost 
 
 [Yin Shen](Yin%20Shen.md) agreed to carry her, and kept her body for herself.
 
-!!! warning "Open"
-    Nass is riding with the party into Grimskalle, still bound to steal the book they were hired to take. What she intends to do when they actually reach it has not been discussed.
+## At Rest
 
-    Her spellbook has not been located.
+She never reached the book herself. Beneath Grimskalle, when Yin Shen's fingers closed on the Codicil for a moment, **the ghost was put to rest**. She left behind what the bargain had promised: her lost spellbook lay near the shipwreck where the party had found Professor Skant.
+
+## The Spellbook
+
+On the way back to the ship, half an hour of searching the snow near the wreck turned it up. Yin Shen read through it; a few of its simplest spells were within her reach.
+
+!!! note "Resolved"
+    The bargain is kept on both sides. Nass is at rest, and her spellbook is in the party's hands.

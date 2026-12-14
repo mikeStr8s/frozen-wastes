@@ -18,6 +18,8 @@ The party sent it to [Edgra Dermoot](../characters/Edgra%20Dermoot.md) of Dougan
 
 Smoke stood in the sky from the direction of Goodmead as the party made their report on the wall.
 
+When the party next came through, by caravan from [Bremen](Bremen.md), the town was **still rebuilding**, great scorch marks running through it where the dragon's radiant breath had passed.
+
 ## Locations in Goodmead
 
 - [The Magikal Morgue](The%20Magikal%20Morgue.md) — the Hobbins family's magical curiosity shop, dealing in items recovered from the frozen wastes, and [Hobbins](../characters/Hobbins.md)'s childhood home. Run by **Logely** and **Drumly Hobbins**, and one of the reasons the family is among Goodmead's more prosperous households.

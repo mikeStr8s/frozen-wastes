@@ -23,6 +23,7 @@ Since then:
 - Hammered the [Chardalyn Dragon](Chardalyn%20Dragon.md) in the forge hard enough that light was still leaking from its plates eight hours later — then worked the same flank open at Easthaven with both fists, and got dragged about by the tail for its trouble
 - Came through a wall of the crashed nautiloid and destroyed a flesh golem's midsection in one blow
 - Took a severe beating from the **ice troll** in the giants' outpost on [Auril's Island](../atlas/Auril's%20Island.md) — and then, once the fight was over, **mended itself in a wash of blue arcane light**
+- Beneath [Grimskalle](../atlas/Grimskalle.md), against two **frost giant skeletons** that were brittle against blunt force: its fist burst the first across the floor, and a punch full of **divine light** erased the second
 
 ## Stored Smites
 

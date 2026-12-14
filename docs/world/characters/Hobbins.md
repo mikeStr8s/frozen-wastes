@@ -10,6 +10,11 @@ A ferret wizard who called the frozen north home. Constantly battling against th
 
 Two and a half feet of white ferret, ten pounds, blue-eyed, nineteen years old, and in possession of an Intelligence score that embarrasses most of the people she meets.
 
+!!! warning "Petrified"
+    Beneath [Grimskalle](../atlas/Grimskalle.md), Hobbins accepted [Auril](../deities/Auril.md)'s offer to court death, and **turned to ice** — a small statue of crystalline ice, everything she carried frozen with her, the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md) included. [Aronious](Aronious.md) carries her in a cup of water.
+
+    [Professor Skant](../artifacts/Professor%20Skant.md) prescribed the cure: **basilisk venom**, distilled into a tonic and poured over her. Her father gave the venom free; Yin Shen and Aronious brewed it, and a cauldron of it waits in a [Goodmead](../atlas/Goodmead.md) inn. The party promised to do it in front of her parents.
+
 ## Before the Dale
 
 Hobbins was born in [Goodmead](../atlas/Goodmead.md) to the well-known Hobbins family, owners of **[The Magikal Morgue](../atlas/The%20Magikal%20Morgue.md)**. Despite the name the business is perfectly legitimate, if unsettling to first-time visitors: the family buys magical items recovered from the frozen wastes — salvaged from unlucky adventurers, or sold on by the rare survivors who make it back — then catalogues them, restores what can be restored, and sells to collectors, travellers, and the next crop of hopefuls.
@@ -66,6 +71,10 @@ She was also, by [Terence Brightbrow](Terence%20Brightbrow.md)'s account and her
 - Exposed the Chardalyn Dragon's core with two lightning orbs, then drove the death-blast away from the militia with a final _thunderwave_.
 - Worked out that an ice troll's regeneration would not survive **fire**, and killed it with an orb wreathed in flame after everything the party cut had knitted shut.
 - Identified what the [Bracers of Archery](../artifacts/Bracers%20of%20Archery.md) wanted before anyone else did, and then offered [Aronious](Aronious.md) basic archery advice mid-apple.
+- Took the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md) from its lectern in Auril's vault.
+- Burned at the ice sarcophagus of the frost giant queen Vasavikin over everyone's objections, until a shriek of rage and a blast of cold answered. She _blinked_ clear; her **mind flayer was destroyed**. She told the others the spell had expired.
+- Went back and took the test of Isolation alone, holding a camp through days of closing darkness and laughter in the night.
+- Said yes when Auril asked her to court death.
 
 ## Stat Block
 
@@ -175,6 +184,8 @@ She was also, by [Terence Brightbrow](Terence%20Brightbrow.md)'s account and her
 ## Notable Possessions
 
 The [Sea Hag's Frozen Eye](../artifacts/Sea%20Hag's%20Frozen%20Eye.md) (mounted on a stick), the [Temporal Stasis Chest](../artifacts/Temporal%20Stasis%20Chest.md), a [Helm of Telepathy](../artifacts/Helm%20of%20Telepathy.md) identified by ritual and passed on, **Torg's journal**, _The History of Caer-Dineval_, the **abandoned cave notes** from the bridge campsite, a **vial of ice troll blood**, **grell beak and tentacles**, twenty-five **splinters of shardeline**, four pebble-sized **tourmalines**, and a quantity of frozen dog food liberated from a speakeasy's cold-storage cellar.
+
+She now carries **the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md)** — frozen into her statue with her — and has copied **_frost fingers_** from it. From her solo test of Isolation she brought back **six iron-laced great-elk antlers**, meant for arrowheads for Aronious, and a bushel of dried fruit, herbs and spices to make into medicine.
 
 She also carries a **Charm of the Ice Troll** — the snowflake a [Chwinga](../creatures/Chwinga.md) left for her overnight in the tundra.
 

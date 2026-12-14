@@ -13,4 +13,4 @@ The party let him go with more questions than answers.
 The lead came while they were trying to work out what the **temporal stasis chest** from [The Black Spire](The%20Black%20Spire.md) could do, having just been offered scrap value for it by a dwarven smith who thought it would make a breastplate or two.
 
 !!! warning "Unresolved"
-    The party has never gone to the Violet Hold Inn. Its location is unknown, nobody has confirmed it exists, and nobody has explained how a stranger knew what they were carrying.
+    The party has never gone to the Violet Hold Inn. Its location is unknown, nobody has confirmed it exists, and nobody has explained how a stranger knew what they were carrying. Back in [Bremen](Bremen.md) needing a magic shop, the party remembered the name — and still had no idea where it was.

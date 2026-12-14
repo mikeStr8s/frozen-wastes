@@ -84,6 +84,8 @@ She offered a prayer of thanks to her sister when the dragon was dead.
 - Sold the Sunblight treasure to an Easthaven jeweler without telling anyone, and has still not said what the total was.
 - Lifted [Professor Skant](../artifacts/Professor%20Skant.md) from a frozen corpse on [Auril's Island](../atlas/Auril's%20Island.md), and threw out the ghost that immediately tried to wear her.
 - Stood against a wall with an apple on her head while [Aronious](Aronious.md) shot it five times.
+- Passed every one of [Auril's Tests](../lore/Auril's%20Tests.md) she entered — and in Cruelty, drove her daggers through the skulls of four kneeling elders while the others stood back.
+- Heard [Auril](../deities/Auril.md)'s voice ask her to court death and receive her blessing, and refused.
 
 ## The Passenger
 
@@ -218,8 +220,8 @@ She is walking into Grimskalle with a rival claimant to the book riding along.
 
 ## Notable Possessions
 
-[Helm of Telepathy](../artifacts/Helm%20of%20Telepathy.md), attuned on the road to Targos. [Sephek's Dagger](../artifacts/Sephek's%20Dagger.md). The [Gray Bag of Tricks](../artifacts/Gray%20Bag%20of%20Tricks.md), the [Grell Tentacle Whip](../artifacts/Grell%20Tentacle%20Whip.md), and **Dzaan's folio** of handwritten magic. A **book of Netheril** and a **chardalyn notebook**. Three **potions of resistance** (acid, cold, force). An **owl familiar**, which has scouted ahead of the ship, over the valley of the nautiloid, and down an ice troll's burrow.
+[Helm of Telepathy](../artifacts/Helm%20of%20Telepathy.md), attuned on the road to Targos. [Sephek's Dagger](../artifacts/Sephek's%20Dagger.md). The [Gray Bag of Tricks](../artifacts/Gray%20Bag%20of%20Tricks.md), the [Grell Tentacle Whip](../artifacts/Grell%20Tentacle%20Whip.md), and **Dzaan's folio** of handwritten magic. A **book of Netheril** and a **chardalyn notebook**. A **potion of cold resistance** — the acid and force potions went to the ship's first mate, passed off as artifacts from the island. Her recovered **[kimono](../artifacts/Yin%20Shen's%20Kimono.md)**. A **bag of holding** from [The Magikal Morgue](../atlas/The%20Magikal%20Morgue.md), bought on [Drumly Hobbins](Drumly%20Hobbins.md)'s contract, and a **gauntlet of amethyst**. [Nass Lantomir](Nass%20Lantomir.md)'s **spellbook**. **Studded leather** armor. An **owl familiar**, which has scouted ahead of the ship, over the valley of the nautiloid, and down an ice troll's burrow.
 
-She also carries [Professor Skant](../artifacts/Professor%20Skant.md), and [Nass Lantomir](Nass%20Lantomir.md).
+She also carries [Professor Skant](../artifacts/Professor%20Skant.md), and the [Shield Guardian Amulet](../artifacts/Shield%20Guardian%20Amulet.md) — called in from Aronious, as her apple favor, until he is rid of the axe.
 
 She also carries a **Charm of the Ice Troll**: the snowflake a [Chwinga](../creatures/Chwinga.md) left for her to find in the morning after keeping [Aronious](Aronious.md) company through his watch.

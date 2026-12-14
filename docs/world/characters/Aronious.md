@@ -64,6 +64,8 @@ He now walks as both ranger and paladin, sworn to the Ancients.
 - Bonded to the Netherese **Shield Guardian** through the amulet recovered from the black spire, and has commanded it since.
 - Lashed the Chardalyn Dragon's jaw shut with _thorn whip_ at the walls of Easthaven, then put an arrow clean through the core at its heart.
 - Put five arrows in a row through an apple on [Yin Shen](Yin%20Shen.md)'s head to attune the [Bracers of Archery](../artifacts/Bracers%20of%20Archery.md).
+- Lifted a giant's greataxe from the floor of a chamber beneath Grimskalle and attuned to it before reading the rest. It is the cursed [Berserker Axe](../artifacts/Berserker%20Axe.md), and he will not let it go.
+- Stared [Drumly Hobbins](Drumly%20Hobbins.md) into opening his private collection without saying a word. Drumly already knew him — from the Gelp board outside his shop.
 
 ## Five Arrows Through an Apple
 
@@ -181,6 +183,6 @@ The bracers took.
 
 ## Allies
 
-- The **[Shield Guardian](../creatures/Shield%20Guardian.md)** (64 HP), bound to the [amulet](../artifacts/Shield%20Guardian%20Amulet.md) he carries
+- The **[Shield Guardian](../creatures/Shield%20Guardian.md)** (64 HP), bound to the [amulet](../artifacts/Shield%20Guardian%20Amulet.md) — **now in Yin Shen's hands**, taken as her apple favor until he is rid of the cursed axe
 - His primal companion, most recently a reindeer of Icewind Dale — **destroyed by an ice troll** in the giants' outpost on Auril's Island, and called back afterward
 - A **Charm of the Ice Troll** — the snowflake a [Chwinga](../creatures/Chwinga.md) pressed into his hand on a night watch

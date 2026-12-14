@@ -24,6 +24,44 @@ The captain of the ship that had carried them saw it too, and it showed. Asked a
 
 The party did not wait for her to leave a second time. They went up the mountain the next morning.
 
+## The Mark of Auril
+
+Beneath [Grimskalle](../atlas/Grimskalle.md), the doors of **[her tests](../lore/Auril's%20Tests.md)** carry whoever opens them somewhere else entirely — and they arrive marked. Over each head hangs **a small blue snowflake, glowing**: the mark of Auril.
+
+The people of the north know it on sight. A camp of Reghed nomads took the party for her emissaries and drew weapons:
+
+> "We shall not lie down and die for your pleasure. Emissaries of Auril, be gone, vultures!"
+
+The queen of the Tiger tribe read the same mark the other way. Auril had blessed them, she told her warriors; the Frostmaiden had sent emissaries to watch over the camp.
+
+[Hobbins](../characters/Hobbins.md) blasted the mark above her own head. It shimmered, came apart, and formed again.
+
+In the Test of Preservation the mark came with Hobbins even when she followed the others late, floating above her head as she arrived on her mind flayer's shoulder.
+
+## Her Vault
+
+According to **[Akuma](../characters/Akuma.md)**, the awakened walrus who keeps her dungeon, Auril's servants keep her treasures in a vault beneath Grimskalle. It opens only to those who prove themselves **faithful to Auril and what she stands for**, by passing four tests.
+
+The party passed all four, and the vault opened. In its first room, three tablets of ice carry **her tenets**, one for each test. Further in lay the [Codicil of White](../artifacts/The%20Codicil%20of%20White.md).
+
+## The Offer
+
+In a mist-filled room beyond the tablets, its floor covered in the shattered ice of three human figures, a feminine voice spoke in [Yin Shen](../characters/Yin%20Shen.md)'s head. She knew it for Auril's.
+
+> "Will you court death and receive my blessing?"
+
+No one else heard it; only Yin Shen had passed every test she entered. The broken figures on the floor were the petrified remains of people who had courted death there before, and not succeeded.
+
+Yin Shen refused.
+
+[Hobbins](../characters/Hobbins.md) accepted. She heard the same voice, said yes, and **turned to ice** — a small crystalline statue, petrified, wearing a look of surprise and fear.
+
+## Unanswered
+
+Lost far north along the [Spine of the World](../atlas/Spine%20of%20the%20World.md) in the Test of Endurance, Hobbins — who has no quarrel with Auril — went off on her own and sent up an apology, and asked to be taken back.
+
+Nothing answered.
+
 ## Her Reach
 
 - **[Yin Shen](../characters/Yin%20Shen.md)** fell to the mortal world marked by Auril's endless Rime.
